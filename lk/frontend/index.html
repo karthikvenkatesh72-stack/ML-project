@@ -1,0 +1,41 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<title>Marketing Campaign Impact Predictor</title>
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<div class="container">
+    <h1>Marketing Campaign Impact Predictor</h1>
+    <p class="subtitle">Predict how effective your marketing campaign will be</p>
+
+    <form id="predictForm">
+        <label for="budget">Campaign Budget (₹)</label>
+        <input type="number" id="budget" placeholder="e.g. 20000" required>
+
+        <label for="reach">Audience Reach (people)</label>
+        <input type="number" id="reach" placeholder="e.g. 70000" required>
+
+        <label for="engagement">Engagement Rate (0 to 1)</label>
+        <input type="number" step="0.01" id="engagement" placeholder="e.g. 0.28" required>
+
+        <label for="duration">Campaign Duration (days)</label>
+        <input type="number" id="duration" placeholder="e.g. 20" required>
+
+        <button type="submit">Predict Impact</button>
+    </form>
+
+    <div id="resultBox" class="result-box hidden">
+        <h2>Prediction Result</h2>
+        <p><strong>Impact Score:</strong> <span id="scoreOutput"></span></p>
+        <p><strong>Impact Category:</strong> <span id="categoryOutput"></span></p>
+    </div>
+
+    <div id="errorBox" class="error-box hidden"></div>
+</div>
+
+<script src="script.js"></script>
+</body>
+</html>
